@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hello, I'm Lakshanika! 👋
 
-<!--
-**Lakshanika1/Lakshanika1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Frontend Developer
 
-Here are some ideas to get you started:
+I'm a Computer Science and Engineering student interested in
+frontend development and building user-friendly websites.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 💻 Technical Skills
+- HTML5
+- CSS3
+- JavaScript
+- Responsive Web Design
+- Git and GitHub
+
+### 🚀 Projects
+- Personal Portfolio Website
+- Restaurant Landing Page
+- Business Website
+
+### 🎓 Education
+B.E. Computer Science and Engineering
+
+### 📫 Connect With Me
+- LinkedIn: [My LinkedIn](YOUR_LINKEDIN_URL)
+- GitHub: [My GitHub](YOUR_GITHUB_URL)
