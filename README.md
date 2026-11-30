@@ -21,5 +21,5 @@ frontend development and building user-friendly websites.
 B.E. Computer Science and Engineering
 
 ### 📫 Connect With Me
-- LinkedIn: [My LinkedIn](YOUR_LINKEDIN_URL)
-- GitHub: [My GitHub](YOUR_GITHUB_URL)
+- LinkedIn: [My LinkedIn]([YOUR_LINKEDIN_URL](https://www.linkedin.com/in/lakshanika-a-p-037b3735a/))
+- GitHub: [My GitHub]([YOUR_GITHUB_URL](https://github.com/Lakshanika1))
